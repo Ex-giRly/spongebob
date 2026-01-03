@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Pseudo-Class Demo</title>
+    <style>
+        body {
+            background-color: pink;
+            font-family: Arial, sans-serif;
+        }
+
+        a {
+            color: deeppink;
+            text-decoration: none;
+            font-size: 20px;
+        }
+
+        a:hover {
+            color: white;
+            background-color: hotpink;
+            padding: 5px;
+        }
+
+        a:visited {
+            color: purple;
+        }
+
+        button {
+            background-color: hotpink;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: deeppink;
+        }
+
+        button:active {
+            background-color: purple;
+        }
+
+        input:focus {
+            border: 2px solid deeppink;
+            outline: none;
+        }
+
+        ul li:first-child {
+            color: white;
+            background-color: deeppink;
+        }
+
+        ul li:nth-child(2) {
+            color: purple;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CSS Pseudo-Class Activity</h1>
+    <p><a href="#">Hover or click this link</a></p>
+    <p><button>Click Me</button></p>
+    <p><input type="text" placeholder="Focus on me"></p>
+    <ul>
+        <li>First item styled with :first-child</li>
+        <li>Second item styled with :nth-child(2)</li>
+        <li>Third item normal</li>
+    </ul>
+</body>
+
+</html>
